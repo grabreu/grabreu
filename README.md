@@ -10,6 +10,7 @@ Software Developer with 6+ years of experience, currently building a portfolio o
 
 **Apps**
 
+- [gamedex](https://github.com/grabreu/gamedex): a game catalog API with semantic search, using Azure OpenAI embeddings and Cosmos DB vector search
 - [slug-pages](https://github.com/grabreu/slug-pages): an anonymous scratchpad running entirely on Cloudflare Workers + D1
 - [grabreu.dev](https://github.com/grabreu/grabreu.dev): this portfolio site, built with Astro and Tailwind CSS, deployed on Cloudflare Workers
 
